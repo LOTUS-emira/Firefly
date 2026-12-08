@@ -48,7 +48,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "Demo site",
 
 	// 站点 URL
-	site_url: "https://firefly.cuteleaf.cn",
+	site_url: "https://37ofzd3b5oh4aenr4tz.traesite.cn",
 
 	// 站点描述
 	description:
